@@ -6,15 +6,15 @@ Users shall design a 150% model for their system, and will be able to generate v
 
 * Installation[Installation]
 * Definitions[Definitions]
-*link:General[General purpose of the module]*
-*link:VEL[Variability Exchange Language]*
-*link:Project_setup[Project setup]*
-*link:Constraints[Constraints types]*
-*link:Constraints#Structural[Structural]*
-*link:Constraints#Parameter[Parameter]*
-*link:Diagram[Diagram types]*
-*link:Commands[Commands]*
-*link:Commands#Export-VEL-description[Variability model export]*
+* General[General purpose of the module]
+* link:VEL[Variability Exchange Language]
+* link:Project_setup[Project setup]
+* link:Constraints[Constraints types]
+* link:Constraints#Structural[Structural]*
+* link:Constraints#Parameter[Parameter]*
+* link:Diagram[Diagram types]
+* link:Commands[Commands]
+* link:Commands#Export-VEL-description[Variability model export]
 *link:Commands#Create-variant[Variant creation]*
 
 *link:https://youtu.be/6plSzt_ikIs.html[A video demonstration of the tool is available here]*
