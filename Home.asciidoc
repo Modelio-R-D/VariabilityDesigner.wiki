@@ -1,6 +1,6 @@
 image:images/logo-modelio-v4.png[Modelio]
 
-Welcome to Variability Designer wiki!
+=Welcome to Variability Designer wiki!
 
 This module is made to represent the variability of a model inside Modelio, and to allow the connection with an external variability management tool.
 Users shall design a 150% model for their system, and will be able to generate variants of it with the help of the aforementioned external tool.
