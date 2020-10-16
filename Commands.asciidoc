@@ -3,7 +3,7 @@ Export VEL description
 
 This command will create a link:VEL[VEL description]
 
-image::images/Commands_CommandGenerateVELDescription.png[Generate VEL description]
+image::images/Commands_CommandGenerateVELDescription.png[]
 
 
 Create variant
