@@ -11,7 +11,6 @@ Users shall design a 150% model for their system, and will be able to generate v
 * link:Constraints[Constraints types]
 * link:Constraints#Structural[Structural]
 * link:Constraints#Parameter[Parameter]
-* link:Diagram[Diagram types]
 * link:Commands[Commands]
 * link:Commands#Export-VEL-description[Variability model export]
 * link:Commands#Create-variant[Variant creation]
