@@ -5,7 +5,7 @@ This module is made to represent the variability of a model inside Modelio, and 
 Users shall design a 150% model for their system, and will be able to generate variants of it with the help of the aforementioned external tool.
 
 *link:Installation[Installation]*
-*link:Definitions[Definitions]*
+* Definitions[Definitions]
 *link:General[General purpose of the module]*
 *link:VEL[Variability Exchange Language]*
 *link:Project_setup[Project setup]*
