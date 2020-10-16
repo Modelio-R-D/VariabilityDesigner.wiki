@@ -1,0 +1,19 @@
+[[add-the-module-to-the-catalog]]
+Add the module to the catalog
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+* Download the _.jmdac_ module file joined to this project.
+* Open the _Configuration > Modules catalog…_ menu.
+* Click _Add a module to the catalog…_ and add the file downloaded before.
+
+The Variability Designer module can now be deployed in any Modelio project.
+
+
+
+[[deploy-the-module-in-the-project]]
+Deploy the module in the project
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+* If not already done, add the module to the module catalog __(See previous section)__.
+* Open the _Configuration > Modules…_ menu.
+* Click on _Add_ and select the Variability Designer module in the list.
