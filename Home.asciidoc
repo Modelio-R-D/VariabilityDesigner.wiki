@@ -13,4 +13,4 @@ Users shall design a 150% model for their system, and will be able to generate v
 * link:Commands#Export-VEL-description[Variability model export]
 * link:Commands#Create-variant[Variant creation]
 
-* link:https://youtu.be/6plSzt_ikIs.html[A video demonstration of the tool is available here]
+link:https://youtu.be/6plSzt_ikIs[A video demonstration of the tool is available here]
