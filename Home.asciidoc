@@ -1,4 +1,7 @@
-image:images/logo-modelio-v4.png[]https://github.com/ModelioOpenSource/Modelio[Modelio Open Source]
+
+link:https://www.modelio.org[image:images/logo-modelio-v4.png[]]
+
+image:images/logo-modelio-v4.png[]
 
 = Welcome to Variability Designer wiki!
 
